@@ -5,7 +5,7 @@
 
 set -e  # Exit on any error
 
-echo "🚀 Starting YouTube Transcript Search App Installation..."
+echo "Starting YouTube Transcript Search App Installation..."
 
 # Colors for output
 RED='\033[0;31m'
